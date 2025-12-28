@@ -1,9 +1,3 @@
-"""
-实验3：手写数字识别
-基于MNIST数据集训练CNN模型，识别手写学号照片
-GPU加速版本 (PyTorch)
-"""
-
 import torch
 import torch.nn as nn
 import torch.optim as optim

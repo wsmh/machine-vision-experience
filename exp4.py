@@ -1,9 +1,3 @@
-"""
-实验4：共享单车检测
-使用 torchvision 的 Faster R-CNN 模型进行目标检测 - GPU加速版本
-支持使用预训练COCO模型检测自行车 (bicycle类别)
-"""
-
 import torch
 import torchvision
 from torchvision import transforms

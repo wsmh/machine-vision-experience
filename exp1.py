@@ -1,16 +1,3 @@
-"""
-实验1：图像滤波与特征提取
-使用GPU加速 (PyTorch + CuPy)
-
-功能：
-1. Sobel算子滤波
-2. 自定义卷积核滤波
-3. 颜色直方图计算
-4. LBP纹理特征提取
-
-注意：滤波、直方图、纹理特征均为手动实现，未调用cv2.filter2D或cv2.calcHist
-"""
-
 import torch
 import numpy as np
 import cv2

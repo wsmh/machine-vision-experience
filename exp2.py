@@ -3,7 +3,6 @@ import numpy as np
 import os
 
 def select_lane_colors(bgr):
-    """保留白色/黄色车道线（HLS 更稳一些）"""
     hls = cv2.cvtColor(bgr, cv2.COLOR_BGR2HLS)
 
     # 白色：亮度高、饱和度低（S 低能压掉很多反光/彩色噪声）
